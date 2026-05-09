@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html class="light" lang="ja">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>ホーム | 一般社団法人 日本文化教育発信機構</title>
+    <meta name="description" content="温故知新。古きを温め、新しきを知る。日本の伝統文化を次世代へ繋ぐ一般社団法人です。"/>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css"/>
+
+    <!-- Tailwind CDN + Config -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="js/tailwind.config.js"></script>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-secondary-container selection:text-on-secondary-container">
+
+<!-- =====================================================
+     TOP NAVIGATION
+     ===================================================== -->
+<nav id="main-nav" class="fixed top-0 w-full z-50 bg-[#fbf9f4]/80 backdrop-blur-xl transition-all duration-300">
+    <div class="w-full pl-4 md:pl-6 pr-8 md:pr-12 py-6 flex justify-between items-center relative">
+
+        <!-- Logo -->
+        <a class='font-headline text-base md:text-lg font-bold text-primary tracking-wider whitespace-nowrap' href='index.html'>
+            一般社団法人　日本文化教育発信機構
+        </a>
+
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center space-x-10">
+            <a class='nav-link font-headline text-sm tracking-widest text-primary opacity-70 hover:opacity-100 transition-opacity' data-page='index.html' href='index.html'>ホーム</a>
+            <a class='nav-link font-headline text-sm tracking-widest text-primary opacity-70 hover:opacity-100 transition-opacity' data-page='about.html' href='about.html'>私たちの想い</a>
+            <a class='nav-link font-headline text-sm tracking-widest text-primary opacity-70 hover:opacity-100 transition-opacity' data-page='activities.html' href='activities.html'>活動内容</a>
+            <a class='nav-link font-headline text-sm tracking-widest text-primary opacity-70 hover:opacity-100 transition-opacity' data-page='support.html' href='support.html'>支援と参加</a>
+            <a class='nav-link font-headline text-sm tracking-widest text-primary opacity-70 hover:opacity-100 transition-opacity' data-page='contact.html' href='contact.html'>お問合せ</a>
+        </div>
+            <!-- SNS Icons -->
+            <div class="hidden md:flex items-center space-x-3 ml-2">
+                <!-- YouTube -->
+                <a href="#" target="_blank" rel="noopener" class="text-primary/50 hover:text-secondary transition-colors" aria-label="YouTube">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                    </svg>
+                </a>
+                <!-- Instagram -->
+                <a href="#" target="_blank" rel="noopener" class="text-primary/50 hover:text-secondary transition-colors" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+                    </svg>
+                </a>
+                <!-- X (Twitter) -->
+                <a href="#" target="_blank" rel="noopener" class="text-primary/50 hover:text-secondary transition-colors" aria-label="X">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>
+                    </svg>
+                </a>
+            </div>
+
+        <!-- Controls -->
+        <div class="flex items-center space-x-4 md:space-x-6">
+            <button id="lang-toggle" class="flex items-center space-x-1 font-headline text-xs tracking-widest text-primary/60 hover:text-primary transition-colors">
+                <span class="material-symbols-outlined text-sm">language</span>
+                <span class="lang-text">JP/EN</span>
+            </button>
+            <a class='hidden md:block bg-primary text-on-primary px-8 py-3 font-headline text-xs tracking-[0.15em] hover:bg-primary-container transition-all duration-300' href='support.html'>参加する</a>
+            <button id="mobile-menu-btn" class="md:hidden text-primary p-1">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+
+        <!-- Bottom border line -->
+        <div class="absolute bottom-0 left-0 w-full h-[1px] bg-surface-container-low"></div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden bg-[#fbf9f4] border-t border-outline-variant/30 px-8">
+        <div class="py-6 space-y-1">
+            <a class='nav-link block font-headline text-sm tracking-widest text-primary/70 hover:text-primary py-3 border-b border-outline-variant/20' data-page='index.html' href='index.html'>ホーム</a>
+            <a class='nav-link block font-headline text-sm tracking-widest text-primary/70 hover:text-primary py-3 border-b border-outline-variant/20' data-page='about.html' href='about.html'>私たちの想い</a>
+            <a class='nav-link block font-headline text-sm tracking-widest text-primary/70 hover:text-primary py-3 border-b border-outline-variant/20' data-page='activities.html' href='activities.html'>活動内容</a>
+            <a class='nav-link block font-headline text-sm tracking-widest text-primary/70 hover:text-primary py-3 border-b border-outline-variant/20' data-page='support.html' href='support.html'>支援と参加</a>
+            <a class='nav-link block font-headline text-sm tracking-widest text-primary/70 hover:text-primary py-3' data-page='contact.html' href='contact.html'>お問合せ</a>
+            <a class='mt-4 inline-block bg-primary text-on-primary px-8 py-3 font-headline text-xs tracking-[0.15em]' href='support.html'>参加する</a>
+        </div>
+    </div>
+</nav>
+
+<!-- =====================================================
+     MAIN CONTENT
+     ===================================================== -->
+<main class="pt-24">
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-[90vh] flex items-center px-8 md:px-16 overflow-hidden">
+        <!-- Background image (right side bleed) with left-to-right reveal -->
+        <div class="absolute right-0 top-0 w-2/3 h-full z-0 hero-img-reveal">
+            <img
+                alt="Kintsugi ceramic bowl"
+                class="w-full h-full object-cover object-center rounded-sm"
+                src="images/hero-pottery.jpg"
+            />
+            <div class="absolute inset-0 bg-gradient-to-r from-background via-background/40 to-transparent"></div>
+        </div>
+        <style>
+            .hero-img-reveal {
+                clip-path: inset(0 100% 0 0);
+                animation: heroRevealLR 1.4s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.3s forwards;
+            }
+            @keyframes heroRevealLR {
+                from { clip-path: inset(0 100% 0 0); }
+                to   { clip-path: inset(0 0 0 0); }
+            }
+        </style>
+
+        <!-- Hero text -->
+        <div class="relative z-10 max-w-2xl scroll-reveal">
+            <span class="font-label text-[10px] tracking-[0.4em] text-secondary mb-6 block uppercase">General Incorporated Association</span>
+
+            <!-- Japanese hero text -->
+            <div class="lang-jp">
+                <h1 class="font-headline text-6xl md:text-8xl leading-tight text-primary mb-8 tracking-tighter">
+                    温故知新<br/>
+                    <span class="text-3xl md:text-4xl block mt-4 font-normal">故きを温ねて　新しきを知る。</span>
+                </h1>
+                <p class="font-body text-lg text-on-surface-variant leading-relaxed mb-10 max-w-lg">
+                    古来より受け継がれてきた、その地の風習。<br/>
+                    私たちは、伝統の過去と未来を結ぶ存在として、変化の中にある普遍の美を次世代へと継承していきます。
+                </p>
+            </div>
+
+            <!-- English hero text (hidden by default) -->
+            <div class="lang-en hidden">
+                <h1 class="font-headline text-5xl md:text-7xl leading-tight text-primary mb-8 tracking-tighter">
+                    OnKoChiShin<br/>
+                    <span class="text-2xl md:text-3xl block mt-4 font-normal leading-relaxed">Learning from the Past to Understand the Future</span>
+                </h1>
+                <p class="font-body text-lg text-on-surface-variant leading-relaxed mb-10 max-w-lg">
+                    By cherishing the past, we gain insight into the future.<br/>
+                    The local customs that have been passed down since ancient times.<br/>
+                    As a bridge connecting the traditional past with the future, we will pass on the timeless beauty found within change to the next generation.
+                </p>
+            </div>
+
+            <div class="flex items-center space-x-8">
+                <a class='group flex items-center space-x-4 text-primary font-headline' href='mission.html'>
+                    <span class="border-b border-secondary pb-1 group-hover:text-secondary transition-colors">Our Mission</span>
+                    <span class="material-symbols-outlined text-secondary">arrow_right_alt</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Vertical side label -->
+        <div class="absolute left-8 bottom-12 writing-vertical hidden lg:block">
+            <span class="font-label text-[10px] tracking-[0.5em] text-outline-variant uppercase">Harmonizing Heritage with Innovation</span>
+        </div>
+    </section>
+
+    <!-- PHILOSOPHY BENTO GRID -->
+    <section class="py-32 px-8 md:px-16 bg-surface-container-low washi-texture">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20">
+                <div class="scroll-reveal">
+                    <span class="font-label text-[10px] tracking-[0.4em] text-secondary mb-4 block">PHILOSOPHY</span>
+                    <h2 class="font-headline text-5xl md:text-6xl text-primary tracking-tight leading-[1.35]">
+                        <span class="lang-jp">文化保存の<br/><span class="ml-24">新たな形</span></span>
+                        <span class="lang-en hidden">A New Form<br/><span class="ml-24">of Preservation</span></span>
+                    </h2>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-12 gap-8">
+                <!-- Large Feature Card -->
+                <div class="col-span-12 lg:col-span-7 bg-surface-container-lowest p-12 relative overflow-hidden group scroll-reveal">
+                    <div class="relative z-10">
+                        <h3 class="font-headline text-2xl mb-6 text-primary" data-en="Bridging the Gap in Succession">継承の断絶を埋める</h3>
+                        <p class="font-body text-on-surface-variant leading-relaxed mb-8 max-w-md" data-en="Aging artisans and a shortage of successors. Through our education programs, we carry the lineage of craftsmanship to the next generation.">
+                            職人の高齢化と後継者不足。私たちは教育プログラムを通じて、技術の血脈を次世代へと繋ぎます。
+                        </p>
+                        <a class='text-xs font-label tracking-[0.2em] border-b border-secondary pb-1 text-primary hover:text-secondary transition-colors' href='succession.html'>READ MORE</a>
+                    </div>
+                    <div class="absolute -right-12 -bottom-12 w-64 h-64 opacity-5 group-hover:opacity-10 transition-opacity pointer-events-none">
+                        <span class="material-symbols-outlined text-[200px]">architecture</span>
+                    </div>
+                </div>
+
+                <!-- Side Card 1 -->
+                <div class="col-span-12 md:col-span-6 lg:col-span-5 bg-primary text-on-primary p-12 scroll-reveal">
+                    <h3 class="font-headline text-2xl mb-6 text-secondary-fixed" data-en="Redefining Tradition">伝統の再定義</h3>
+                    <p class="font-body opacity-80 leading-relaxed mb-8" data-en="Product design attuned to modern lifestyles. Traditional craftsmanship does not belong only in museums.">
+                        現代のライフスタイルに合わせたプロダクトデザイン。伝統工芸は博物館の中だけにあるものではありません。
+                    </p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-4xl font-headline italic opacity-20">01</span>
+                        <span class="material-symbols-outlined text-secondary-fixed">auto_awesome</span>
+                    </div>
+                </div>
+
+                <!-- Side Card 2 -->
+                <div class="col-span-12 md:col-span-6 lg:col-span-4 bg-surface-container-high p-8 flex flex-col justify-between scroll-reveal">
+                    <div>
+                        <span class="material-symbols-outlined text-secondary mb-4">history_edu</span>
+                        <h3 class="font-headline text-2xl mb-6 text-primary" data-en="Education & Outreach">教育と普及</h3>
+                        <p class="font-body text-on-surface-variant leading-relaxed" data-en="See it, learn it, try it. Through such experiences, we create opportunities to touch culture with one's own hands.">
+                            目で見て、習い、やってみる。そういった経験を通じ、自らの手で文化に触れる機会を創出します。
+                        </p>
+                    </div>
+                    <span class="text-4xl font-headline italic text-primary/10">02</span>
+                </div>
+
+                <!-- Long Bottom Image Card -->
+                <div class="col-span-12 lg:col-span-8 relative group scroll-reveal">
+                    <img
+                        alt="Artisan at work"
+                        class="w-full h-80 object-cover rounded-sm"
+                        src="images/craftsman.jpg"
+                    />
+                    <div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <a class='bg-surface text-primary px-8 py-4 font-headline tracking-widest hover:bg-secondary hover:text-white transition-colors' data-en='See the Artisans&#39; Stories' href='activities.html'>職人の物語を見る</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT SECTION (Asymmetric) -->
+    <section class="py-32 px-8 md:px-16 overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-24">
+            <!-- Image -->
+            <div class="lg:w-1/2 relative scroll-reveal">
+                <div class="absolute -top-12 -left-12 w-48 h-48 bg-secondary/5 rounded-full blur-3xl pointer-events-none"></div>
+                <img
+                    alt="Japanese temple architecture"
+                    class="w-full h-[600px] object-cover shadow-2xl rounded-sm grayscale hover:grayscale-0 transition-all duration-700"
+                    src="images/japanese-architecture.jpg"
+                />
+                <div class="absolute -bottom-8 -right-8 bg-surface-container-lowest p-8 shadow-xl max-w-xs">
+                    <span class="font-label text-[10px] tracking-[0.3em] text-secondary mb-2 block">SINCE 2024</span>
+                    <p class="font-headline text-lg text-primary leading-tight" data-en="Activities Connecting Regional Appeal to the Future">地方の魅力を未来へ繋ぐ活動</p>
+                </div>
+            </div>
+
+            <!-- Text -->
+            <div class="lg:w-1/2 scroll-reveal">
+                <h2 class="font-headline text-5xl text-primary mb-8 leading-tight">
+                    <span class="lang-jp">地方にこそ残る、<br/>日本の真髄を<br/>次世代へ</span>
+                    <span class="lang-en hidden">Japan's Essence Lives<br/>in the Regions —<br/>Pass It to the Next Generation</span>
+                </h2>
+                <p class="font-body text-on-surface-variant text-base leading-relaxed mb-12">
+                    <span class="lang-jp">私たちは、日本の真の伝統や文化は、今も地方の暮らしの中にこそ息づいていると信じています。失われつつある「古き良き日本」を再発見し、新しい価値として育む。それが私たちの使命です。</span>
+                    <span class="lang-en hidden">We believe that Japan's true traditions and culture still live on in the everyday life of its regions. To rediscover the "timeless Japan" that is fading away and nurture it as new value — that is our mission.</span>
+                </p>
+                <div class="space-y-10">
+                    <div class="flex gap-6">
+                        <span class="font-headline text-2xl text-secondary flex-shrink-0">一</span>
+                        <div>
+                            <h4 class="font-headline text-lg text-primary mb-2" data-en="Revitalizing Regional Economies">地域経済の活性化</h4>
+                            <p class="font-body text-on-surface-variant text-sm leading-relaxed" data-en="By promoting the appeal of local areas, we work to slow depopulation, restore community vitality, and build a sustainable foundation for cultural succession.">地方の魅力を発信し、過疎化の流れを遅らせ、地域の活力を取り戻し、持続可能な文化継承の基盤を創ります。</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <span class="font-headline text-2xl text-secondary flex-shrink-0">二</span>
+                        <div>
+                            <h4 class="font-headline text-lg text-primary mb-2" data-en="Nurturing Youth Who Will Shape Japan's Future">日本の未来を背負っていく若者の育成支援</h4>
+                            <p class="font-body text-on-surface-variant text-sm leading-relaxed" data-en="We send young Japanese students overseas, providing opportunities to develop not only language skills, but leadership and diverse perspectives.">日本の少年少女を海外へ送り出し、語学だけでなくリーダーシップや多様な考え方を学ぶ機会を提供しています。</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <span class="font-headline text-2xl text-secondary flex-shrink-0">三</span>
+                        <div>
+                            <h4 class="font-headline text-lg text-primary mb-2" data-en="Creating Deeper Understanding of Japanese Culture for Japan Enthusiasts">親日家たちへ更なる日本文化理解の機会創出</h4>
+                            <p class="font-body text-on-surface-variant text-sm leading-relaxed" data-en="We support homestay experiences in rural Japan for young people from abroad, promoting activities that let them learn Japanese culture firsthand.">海外の少年少女たちへの日本の田舎への滞在を支援し、日本の文化を直接学んでもらう活動を推進しています。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORIGIN CTA SECTION -->
+    <section class="relative py-32 px-8 md:px-16 bg-primary overflow-hidden">
+        <!-- Background image (久留米絣) -->
+        <div class="absolute inset-0 pointer-events-none">
+            <img src="images/origin-bg.jpg" alt="" class="w-full h-full object-cover"/>
+            <div class="absolute inset-0 bg-primary/80"></div>
+        </div>
+        <div class="max-w-4xl mx-auto text-center relative z-10 scroll-reveal">
+            <span class="font-label text-[10px] tracking-[0.5em] text-secondary-fixed mb-6 block uppercase">The Core Story</span>
+            <h2 class="font-headline text-4xl md:text-5xl text-on-primary mb-8 leading-tight tracking-tight" data-en="The Crossroads of Tradition and Future — The Origin of Our Activities">
+                伝統と未来の交差点。私たちの活動の原点
+            </h2>
+            <p class="font-body text-on-primary/70 text-lg mb-12 max-w-2xl mx-auto leading-relaxed" data-en="Why did we rise to protect tradition? Delve into the depths of Japanese culture and discover the record of our steady steps toward the future. We unravel our purpose.">
+                なぜ私たちは今、伝統を守ろうと立ち上がったのか。日本文化の深層に触れ、未来へと続く確かな歩みの記録を。私たちの存在意義（パーパス）を解き明かします。
+            </p>
+            <a class='group inline-flex items-center space-x-6' href='activities.html'>
+                <span class="relative bg-secondary-fixed text-primary px-12 py-5 font-headline text-lg tracking-[0.2em] hover:bg-white transition-colors duration-500 block" data-en="The Origin of Our Activities">
+                    私たちの活動の原点
+                </span>
+                <span class="material-symbols-outlined text-secondary-fixed text-4xl group-hover:translate-x-4 transition-transform duration-500">arrow_right_alt</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- NEWS SECTION -->
+    <section class="py-32 px-8 md:px-16 bg-surface-container-low/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex justify-between items-end mb-16 border-b border-outline-variant pb-8">
+                <div class="scroll-reveal">
+                    <span class="font-label text-[10px] tracking-[0.4em] text-secondary mb-4 block">NEWS &amp; EVENTS</span>
+                    <h2 class="font-headline text-4xl text-primary tracking-tight" data-en="Latest News">最新のお知らせ</h2>
+                </div>
+                <a href="#" class="group flex items-center space-x-2 text-primary font-headline text-sm">
+                    <span class="border-b border-transparent group-hover:border-secondary transition-all" data-en="View All">一覧を見る</span>
+                    <span class="material-symbols-outlined text-secondary text-lg">arrow_forward</span>
+                </a>
+            </div>
+
+            <div class="space-y-0">
+                <!-- News Item 1 -->
+                <div class="group py-8 flex flex-col md:flex-row md:items-center gap-6 border-b border-outline-variant hover:bg-surface-container/30 transition-colors cursor-pointer px-4 -mx-4 scroll-reveal">
+                    <div class="flex items-center gap-6 min-w-[240px]">
+                        <span class="font-label text-sm text-on-surface-variant">2024.03.15</span>
+                        <span class="px-3 py-1 bg-primary text-on-primary font-label text-[10px] tracking-widest uppercase">News</span>
+                    </div>
+                    <h3 class="font-headline text-xl text-primary flex-grow group-hover:text-secondary transition-colors" data-en="Symposium: 'Creating the Future of Traditional Crafts' to Be Held">「伝統工芸の未来を創る」シンポジウムを開催いたします</h3>
+                    <span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors md:block hidden">chevron_right</span>
+                </div>
+                <!-- News Item 2 -->
+                <div class="group py-8 flex flex-col md:flex-row md:items-center gap-6 border-b border-outline-variant hover:bg-surface-container/30 transition-colors cursor-pointer px-4 -mx-4 scroll-reveal">
+                    <div class="flex items-center gap-6 min-w-[240px]">
+                        <span class="font-label text-sm text-on-surface-variant">2024.03.02</span>
+                        <span class="px-3 py-1 bg-secondary text-on-secondary font-label text-[10px] tracking-widest uppercase">Event</span>
+                    </div>
+                    <h3 class="font-headline text-xl text-primary flex-grow group-hover:text-secondary transition-colors" data-en="Spring Homestay Program: Recruiting Host Families for International Students">春季ホームステイプログラム：海外留学生の受け入れ家庭を募集中</h3>
+                    <span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors md:block hidden">chevron_right</span>
+                </div>
+                <!-- News Item 3 -->
+                <div class="group py-8 flex flex-col md:flex-row md:items-center gap-6 border-b border-outline-variant hover:bg-surface-container/30 transition-colors cursor-pointer px-4 -mx-4 scroll-reveal">
+                    <div class="flex items-center gap-6 min-w-[240px]">
+                        <span class="font-label text-sm text-on-surface-variant">2024.02.20</span>
+                        <span class="px-3 py-1 bg-surface-container-highest text-primary border border-primary/10 font-label text-[10px] tracking-widest uppercase">Report</span>
+                    </div>
+                    <h3 class="font-headline text-xl text-primary flex-grow group-hover:text-secondary transition-colors" data-en="[Activity Report] Report Released on Support for Preserving Traditional Festivals in Oku-Noto">【活動報告】奥能登の伝統的な祭事保存支援に関するレポートを公開</h3>
+                    <span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors md:block hidden">chevron_right</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="py-24 px-8 md:px-16">
+        <div class="bg-surface-container flex flex-col md:flex-row items-center p-16 md:p-24 relative overflow-hidden max-w-7xl mx-auto scroll-reveal">
+            <div class="relative z-10 md:w-2/3">
+                <h2 class="font-headline text-4xl text-primary mb-8 tracking-tight" data-en="Together, Become Guardians of History">共に、歴史の守り人となる</h2>
+                <p class="font-body text-on-surface-variant mb-12 max-w-lg leading-relaxed" data-en="Our activities are supported by the warm generosity of our community. Won't you join us on our journey to pass Japan's beauty to the next generation?">私たちの活動は、皆様の温かいご支援によって支えられています。日本の美を次世代へ繋ぐ旅に、あなたも参加しませんか。</p>
+                <div class="flex flex-wrap gap-6">
+                    <a class='bg-primary text-on-primary px-10 py-4 font-headline tracking-widest hover:bg-primary-container transition-all' data-en='Become a Supporter' href='support.html'>サポーターになる</a>
+                    <a class='border border-outline-variant text-primary px-10 py-4 font-headline tracking-widest hover:bg-surface-container-high transition-all' data-en='Request Information' href='contact.html'>資料請求</a>
+                </div>
+            </div>
+            <div class="absolute right-0 top-0 w-1/3 h-full opacity-10 pointer-events-none">
+                <span class="material-symbols-outlined text-[400px]">spa</span>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- =====================================================
+     FOOTER
+     ===================================================== -->
+<footer class="w-full py-20 px-8 md:px-16 bg-surface-container-low">
+    <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <!-- Brand -->
+            <div>
+                <div class="font-headline text-sm text-primary mb-4 leading-relaxed"><span class="lang-jp">一般社団法人<br/>日本文化教育発信機構</span><span class="lang-en hidden">Japan Culture Education<br/>Dissemination Organization</span></div>
+                <p class="font-body text-xs tracking-widest text-primary/60 leading-loose">
+                    〒802－0816<br/>
+                    福岡県北九州市小倉南区若園2－6－34
+                </p>
+                <div class="flex space-x-4 mt-6">
+                    <span class="material-symbols-outlined text-primary/40 hover:text-secondary cursor-pointer transition-colors text-xl">share</span>
+                    <span class="material-symbols-outlined text-primary/40 hover:text-secondary cursor-pointer transition-colors text-xl">mail</span>
+                </div>
+            </div>
+            <!-- Navigation links -->
+            <div class="flex flex-col space-y-4">
+                <h5 class="font-label text-[10px] tracking-[0.3em] text-secondary uppercase mb-2">Navigation</h5>
+                <a class='font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors' href='index.html'>ホーム</a>
+                <a class='font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors' href='about.html'>私たちの想い</a>
+                <a class='font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors' href='activities.html'>活動内容</a>
+                <a class='font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors' href='support.html'>支援と参加</a>
+            </div>
+            <!-- Connect -->
+            <div class="flex flex-col space-y-4">
+                <h5 class="font-label text-[10px] tracking-[0.3em] text-secondary uppercase mb-2">Connect</h5>
+                <a class='font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors' href='contact.html'>お問い合わせ</a>
+                <a href="#"            class="font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors">プレスキット</a>
+                <a href="#"            class="font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors">プライバシーポリシー</a>
+            </div>
+            <!-- Newsletter -->
+            <div class="flex flex-col">
+                <h5 class="font-label text-[10px] tracking-[0.3em] text-secondary uppercase mb-6">Newsletter</h5>
+                <div class="flex items-center border-b border-primary/20 pb-2">
+                    <input type="email" placeholder="メールアドレス" class="bg-transparent border-none text-xs w-full focus:ring-0 placeholder:opacity-40 tracking-widest font-body"/>
+                    <button class="material-symbols-outlined text-secondary text-sm">arrow_forward</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="border-t border-primary/5 pt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <p class="font-label text-[10px] tracking-widest uppercase text-primary/40">
+                © 2024 一般社団法人 日本文化教育発信機構. All rights reserved.
+            </p>
+            <div class="flex space-x-8 opacity-30">
+                <span class="font-label text-[10px] tracking-widest uppercase text-primary">Since 2024</span>
+                <span class="font-label text-[10px] tracking-widest uppercase text-primary">Kyoto, Japan</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Vertical side decoration -->
+<div class="side-decoration">
+    <div class="h-24 w-[1px] bg-secondary/30"></div>
+    <div class="writing-vertical font-label text-[10px] tracking-[0.4em] uppercase text-secondary/50">Founded 2024 • Cultural Heritage</div>
+</div>
+
+<!-- Scripts -->
+<script src="js/main.js"></script>
+</body>
+</html>

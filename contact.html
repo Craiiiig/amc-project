@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html class="light" lang="ja">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>お問合せ | 一般社団法人 日本文化教育発信機構</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/style.css"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="js/tailwind.config.js"></script>
+</head>
+<body class="font-sans text-on-background selection:bg-secondary-container selection:text-on-secondary-container bg-surface text-on-surface">
+    <nav id="main-nav" class="fixed top-0 w-full z-50 bg-[#fbf9f4]/80 backdrop-blur-xl transition-all duration-300">
+        <div class="w-full pl-4 md:pl-6 pr-8 md:pr-12 py-6 flex justify-between items-center relative">
+            <a class='font-headline text-base md:text-lg font-bold text-primary tracking-wider whitespace-nowrap' href='index.html'>一般社団法人　日本文化教育発信機構</a>
+            <div class="hidden md:flex items-center space-x-10">
+                <a class='nav-link font-headline text-sm tracking-widest text-primary opacity-70 hover:opacity-100 transition-opacity' data-page='index.html' href='index.html'>ホーム</a>
+                <a class='nav-link font-headline text-sm tracking-widest text-primary opacity-70 hover:opacity-100 transition-opacity' data-page='about.html' href='about.html'>私たちの想い</a>
+                <a class='nav-link font-headline text-sm tracking-widest text-primary opacity-70 hover:opacity-100 transition-opacity' data-page='activities.html' href='activities.html'>活動内容</a>
+                <a class='nav-link font-headline text-sm tracking-widest text-primary opacity-70 hover:opacity-100 transition-opacity' data-page='support.html' href='support.html'>支援と参加</a>
+                <a class='nav-link font-headline text-sm tracking-widest text-primary opacity-70 hover:opacity-100 transition-opacity' data-page='contact.html' href='contact.html'>お問合せ</a>
+            </div>
+                <!-- SNS Icons -->
+            <div class="hidden md:flex items-center space-x-3 ml-2">
+                <!-- YouTube -->
+                <a href="#" target="_blank" rel="noopener" class="text-primary/50 hover:text-secondary transition-colors" aria-label="YouTube">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                    </svg>
+                </a>
+                <!-- Instagram -->
+                <a href="#" target="_blank" rel="noopener" class="text-primary/50 hover:text-secondary transition-colors" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+                    </svg>
+                </a>
+                <!-- X (Twitter) -->
+                <a href="#" target="_blank" rel="noopener" class="text-primary/50 hover:text-secondary transition-colors" aria-label="X">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>
+                    </svg>
+                </a>
+            </div>
+            <div class="flex items-center space-x-4 md:space-x-6">
+                <button id="lang-toggle" class="flex items-center space-x-1 font-headline text-xs tracking-widest text-primary/60 hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined text-sm">language</span>
+                    <span class="lang-text">JP/EN</span>
+                </button>
+                <a class='hidden md:block bg-primary text-on-primary px-8 py-3 font-headline text-xs tracking-[0.15em] hover:bg-primary-container transition-all duration-300' href='support.html'>参加する</a>
+                <button id="mobile-menu-btn" class="md:hidden text-primary p-1">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+            <div class="absolute bottom-0 left-0 w-full h-[1px] bg-surface-container-low"></div>
+        </div>
+        <div id="mobile-menu" class="md:hidden bg-[#fbf9f4] border-t border-outline-variant/30 px-8">
+            <div class="py-6 space-y-1">
+                <a class='nav-link block font-headline text-sm tracking-widest text-primary/70 hover:text-primary py-3 border-b border-outline-variant/20' data-page='index.html' href='index.html'>ホーム</a>
+                <a class='nav-link block font-headline text-sm tracking-widest text-primary/70 hover:text-primary py-3 border-b border-outline-variant/20' data-page='about.html' href='about.html'>私たちの想い</a>
+                <a class='nav-link block font-headline text-sm tracking-widest text-primary/70 hover:text-primary py-3 border-b border-outline-variant/20' data-page='activities.html' href='activities.html'>活動内容</a>
+                <a class='nav-link block font-headline text-sm tracking-widest text-primary/70 hover:text-primary py-3 border-b border-outline-variant/20' data-page='support.html' href='support.html'>支援と参加</a>
+                <a class='nav-link block font-headline text-sm tracking-widest text-primary/70 hover:text-primary py-3' data-page='contact.html' href='contact.html'>お問合せ</a>
+                <a class='mt-4 inline-block bg-primary text-on-primary px-8 py-3 font-headline text-xs tracking-[0.15em]' href='support.html'>参加する</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section class="scroll-reveal max-w-7xl mx-auto px-8 py-24 md:py-32">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- Left: Text -->
+                <div>
+                    <div class="inline-block font-headline text-xs tracking-widest text-secondary uppercase mb-4">Communication</div>
+                    <h1 class="font-headline text-5xl md:text-6xl text-primary mb-4 leading-tight">
+                        Inquiry<br/>
+                        <span class="font-headline text-4xl md:text-5xl">お問合せ</span>
+                    </h1>
+                    <p class="font-body text-base md:text-lg text-on-surface/70 italic mb-8 leading-relaxed">
+                        <span class="lang-jp">日本文化の保全についてのご相談、プログラムへのご質問、支援のご相談など。<br/>どのようなご質問でも、丁寧にお応えさせていただきます。</span>
+                        <span class="lang-en hidden">Consultations on Japanese cultural preservation, questions about our programs, support inquiries, and more.<br/>We will respond carefully to any questions you may have.</span>
+                    </p>
+                </div>
+
+                <!-- Right: Hero Image -->
+                <div>
+                    <img src="images/ceramic-bowl.jpg" alt="お問合せ" class="w-full h-[520px] object-cover object-center rounded-sm shadow-lg"/>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Information & Form Section -->
+        <section class="scroll-reveal bg-surface-container-low py-24 md:py-32">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-16">
+                    <!-- Left Sidebar: Contact Information -->
+                    <div class="lg:col-span-1">
+                        <h2 class="font-headline text-2xl text-primary mb-8" data-en="Contact Information">ご連絡先</h2>
+
+                        <div class="mb-8">
+                            <h3 class="font-label text-xs tracking-widest text-secondary uppercase mb-2" data-en="Address">所在地</h3>
+                            <p class="font-body text-base text-on-surface/80 leading-relaxed">
+                                <span class="lang-jp">〒802－0816<br/>福岡県北九州市小倉南区若園2－6－34</span>
+                                <span class="lang-en hidden">〒802-0816<br/>2-6-34 Wakazono, Kokuraminami-ku,<br/>Kitakyushu, Fukuoka</span>
+                            </p>
+                            <p class="font-body text-sm text-on-surface/60 italic mt-2">
+                                <span class="lang-jp">Kokuraminami-ku, Kitakyushu City</span>
+                                <span class="lang-en hidden">Kokuraminami-ku, Kitakyushu City</span>
+                            </p>
+                        </div>
+
+                        <div class="mb-8 pb-8 border-b border-primary/10">
+                            <h3 class="font-label text-xs tracking-widest text-secondary uppercase mb-2" data-en="Email">メール</h3>
+                            <a href="mailto:info@onko-chishin.or.jp" class="font-body text-base text-secondary hover:text-primary transition-colors break-all">
+                                info@onko-chishin.or.jp
+                            </a>
+                            <h3 class="font-label text-xs tracking-widest text-secondary uppercase mb-2 mt-4" data-en="Business Hours">営業時間</h3>
+                            <p class="font-body text-sm text-on-surface/70">
+                                Mon–Fri 10:00–17:00 JST
+                            </p>
+                        </div>
+
+                        <div class="bg-primary-container/30 border-l-4 border-secondary px-6 py-4 rounded-sm">
+                            <p class="font-body text-sm text-on-surface/70 leading-relaxed" data-en="Inquiries will be reviewed during business hours, and we will reply within 2 business days as a general rule.">
+                                お問合せいただいた内容につきましては、営業時間内にご確認させいただき、原則として2営業日以内にご返信いたします。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right: Contact Form -->
+                    <div class="lg:col-span-2">
+                        <form id="contact-form" class="space-y-6">
+                            <h2 class="font-headline text-2xl text-primary mb-8" data-en="Inquiry Form">お問合せフォーム</h2>
+
+                            <!-- Name Input -->
+                            <div>
+                                <label for="contact-name" class="font-label text-xs tracking-widest text-on-surface/60 uppercase block mb-3">Name / お名前</label>
+                                <input type="text" id="contact-name" name="name" required class="w-full border-b-2 border-primary/20 bg-transparent py-3 font-body text-base focus:ring-0 focus:border-primary placeholder:text-on-surface/30" placeholder="山田 太郎"/>
+                            </div>
+
+                            <!-- Email Input -->
+                            <div>
+                                <label for="contact-email" class="font-label text-xs tracking-widest text-on-surface/60 uppercase block mb-3">Email / メールアドレス</label>
+                                <input type="email" id="contact-email" name="email" required class="w-full border-b-2 border-primary/20 bg-transparent py-3 font-body text-base focus:ring-0 focus:border-primary placeholder:text-on-surface/30" placeholder="example@email.com"/>
+                            </div>
+
+                            <!-- Inquiry Type Select -->
+                            <div>
+                                <label for="inquiry-type" class="font-label text-xs tracking-widest text-on-surface/60 uppercase block mb-3">Inquiry Type / お問合せ内容</label>
+                                <select id="inquiry-type" name="inquiry_type" required class="w-full border-b-2 border-primary/20 bg-transparent py-3 font-body text-base focus:ring-0 focus:border-primary text-on-surface/70">
+                                    <option value="" disabled selected class="text-on-surface/30" data-en="Please select">選択してください</option>
+                                    <option value="cultural_preservation" class="text-on-surface" data-en="About cultural preservation">文化保全について</option>
+                                    <option value="donations_support" class="text-on-surface" data-en="About donations and support">寄付と支援について</option>
+                                    <option value="membership" class="text-on-surface" data-en="About membership">会員について</option>
+                                    <option value="programs" class="text-on-surface" data-en="About programs">プログラムについて</option>
+                                    <option value="media" class="text-on-surface" data-en="Media and press inquiries">メディア・取材について</option>
+                                    <option value="other" class="text-on-surface" data-en="Other">その他</option>
+                                </select>
+                            </div>
+
+                            <!-- Message Textarea -->
+                            <div>
+                                <label for="contact-message" class="font-label text-xs tracking-widest text-on-surface/60 uppercase block mb-3">Message / お問合せ内容</label>
+                                <textarea id="contact-message" name="message" required rows="6" class="w-full border-2 border-primary/20 bg-transparent p-4 font-body text-base focus:ring-0 focus:border-primary placeholder:text-on-surface/30 rounded-sm" placeholder="お問合せ内容を入力してください" data-placeholder-jp="お問合せ内容を入力してください" data-placeholder-en="Please enter your inquiry"></textarea>
+                            </div>
+
+                            <!-- Privacy Checkbox -->
+                            <div class="flex items-start gap-3 pt-4">
+                                <input type="checkbox" id="privacy-check" name="privacy" required class="form-checkbox border-primary text-primary focus:ring-primary mt-1"/>
+                                <label for="privacy-check" class="font-body text-sm text-on-surface/70 leading-relaxed">
+                                    <span class="lang-jp">
+                                        <span class="block mb-1">個人情報の取り扱いに同意します。</span>
+                                        <a href="#" class="text-secondary hover:text-primary transition-colors underline">プライバシーポリシーを確認する</a>
+                                    </span>
+                                    <span class="lang-en hidden">
+                                        <span class="block mb-1">I agree to the handling of personal information.</span>
+                                        <a href="#" class="text-secondary hover:text-primary transition-colors underline">View Privacy Policy</a>
+                                    </span>
+                                </label>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="w-full bg-primary text-on-primary py-4 font-headline text-sm tracking-widest hover:bg-primary-container transition-all duration-300 flex items-center justify-center gap-2 mt-8">
+                                Send Inquiry / 送信する
+                                <span class="material-symbols-outlined text-lg animate-pulse">arrow_forward</span>
+                            </button>
+
+                            <!-- Success Message (hidden by default) -->
+                            <div id="form-success" class="hidden bg-primary/10 border-l-4 border-primary px-6 py-4 rounded-sm">
+                                <p class="font-headline text-lg text-primary mb-2" data-en="Thank you">ありがとうございます</p>
+                                <p class="font-body text-sm text-on-surface/70" data-en="Your inquiry has been received. A representative will contact you shortly.">
+                                    お問合せを受け付けました。担当者よりご連絡いたします。
+                                </p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Office Tour Section -->
+        <section class="scroll-reveal max-w-7xl mx-auto px-8 py-24 md:py-32">
+            <div class="text-center mb-16">
+                <h2 class="font-headline text-4xl text-primary mb-4" data-en="Other Ways to Contact Us">その他のお問合せ方法</h2>
+                <p class="font-body text-lg text-on-surface/60" data-en="You can reach us through multiple channels">複数の方法でご連絡いただけます</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Social Media -->
+                <div class="scroll-reveal bg-surface-container rounded-sm p-8">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-lg bg-secondary/20 mb-6 mx-auto">
+                        <span class="material-symbols-outlined text-secondary text-3xl">share</span>
+                    </div>
+                    <h3 class="font-headline text-xl text-primary mb-4 text-center">SNS</h3>
+                    <p class="font-body text-sm text-on-surface/70 text-center leading-relaxed mb-6" data-en="We also accept inquiries via Instagram, Twitter, and LinkedIn.">
+                        Instagramやtwitter、LinkedInでも お問合せを承っています。
+                    </p>
+                    <div class="flex justify-center gap-4">
+                        <a href="#" class="text-secondary hover:text-primary transition-colors">
+                            <span class="material-symbols-outlined text-2xl">public</span>
+                        </a>
+                        <a href="#" class="text-secondary hover:text-primary transition-colors">
+                            <span class="material-symbols-outlined text-2xl">public</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Phone -->
+                <div class="scroll-reveal bg-surface-container rounded-sm p-8">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-lg bg-secondary/20 mb-6 mx-auto">
+                        <span class="material-symbols-outlined text-secondary text-3xl">phone</span>
+                    </div>
+                    <h3 class="font-headline text-xl text-primary mb-4 text-center" data-en="Phone">電話</h3>
+                    <p class="font-body text-sm text-on-surface/70 text-center leading-relaxed mb-6" data-en="For urgent matters, we also accept inquiries by phone.">
+                        お急ぎのご用件は お電話でもお承りしています。
+                    </p>
+                    <p class="font-headline text-lg text-secondary text-center" data-en="Coming Soon">
+                        準備中
+                    </p>
+                </div>
+
+                <!-- Office Visit -->
+                <div class="scroll-reveal bg-surface-container rounded-sm p-8">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-lg bg-secondary/20 mb-6 mx-auto">
+                        <span class="material-symbols-outlined text-secondary text-3xl">location_on</span>
+                    </div>
+                    <h3 class="font-headline text-xl text-primary mb-4 text-center" data-en="Visit">訪問</h3>
+                    <p class="font-body text-sm text-on-surface/70 text-center leading-relaxed mb-6" data-en="We also welcome in-person visits. Please make a reservation in advance.">
+                        直接のご訪問も お待ちしています。事前にご予約ください。
+                    </p>
+                    <button class="w-full bg-primary text-on-primary py-2 font-headline text-xs tracking-widest hover:bg-primary-container transition-all duration-300" data-en="Make a Reservation">
+                        予約する
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Media & Press Section -->
+        <section class="scroll-reveal bg-surface-container-low py-24 md:py-32">
+            <div class="max-w-4xl mx-auto px-8">
+                <h2 class="font-headline text-4xl text-primary mb-8 text-center" data-en="Media & Press">メディア・取材について</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="font-headline text-xl text-primary mb-4" data-en="Press Kit">プレスキット</h3>
+                        <p class="font-body text-base text-on-surface/70 leading-relaxed mb-6" data-en="You can download a press kit summarizing our organization's activities, vision, and statistical information.">
+                            当機構の活動やビジョン、統計情報などをまとめたプレスキットをダウンロードいただけます。
+                        </p>
+                        <a href="#" class="inline-flex items-center gap-2 text-secondary hover:text-primary font-headline text-sm tracking-widest transition-colors">
+                            <span data-en="Download Press Kit">プレスキットをダウンロード</span>
+                            <span class="material-symbols-outlined">download</span>
+                        </a>
+                    </div>
+
+                    <div>
+                        <h3 class="font-headline text-xl text-primary mb-4" data-en="Press Inquiries">取材のご相談</h3>
+                        <p class="font-body text-base text-on-surface/70 leading-relaxed mb-6" data-en="For press inquiries from television, newspapers, magazines, and web media, please feel free to contact us at the email address below.">
+                            テレビ、新聞、雑誌、Web メディアの取材のご依頼は、下記メールアドレスまでお気軽にお問合せください。
+                        </p>
+                        <a href="mailto:press@onko-chishin.or.jp" class="inline-flex items-center gap-2 text-secondary hover:text-primary font-headline text-sm tracking-widest transition-colors">
+                            press@onko-chishin.or.jp
+                            <span class="material-symbols-outlined">mail</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="scroll-reveal max-w-4xl mx-auto px-8 py-24 md:py-32">
+            <h2 class="font-headline text-4xl text-primary mb-16 text-center" data-en="Frequently Asked Questions">よくあるご質問</h2>
+
+            <div class="space-y-6">
+                <details class="group border-b-2 border-primary/10 pb-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-headline text-lg text-primary hover:text-secondary transition-colors">
+                        <span data-en="How long does it usually take to receive a reply?">通常、どのくらいで返信していただけますか?</span>
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <p class="font-body text-on-surface/70 mt-4" data-en="As a general rule, we reply within 2 business days. However, during busy periods or depending on the situation, it may take longer. Thank you for your understanding.">
+                        原則として2営業日以内にご返信させていただきます。ただし、繁忙期や対応状況により、お時間をいただく場合がございます。ご了承ください。
+                    </p>
+                </details>
+
+                <details class="group border-b-2 border-primary/10 pb-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-headline text-lg text-primary hover:text-secondary transition-colors">
+                        <span data-en="Is my personal information safe?">個人情報は安全ですか?</span>
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <p class="font-body text-on-surface/70 mt-4" data-en="Yes. This site is encrypted with SSL (Secure Socket Layer), and your personal information is securely protected. Please refer to our Privacy Policy for details.">
+                        はい。このサイトは SSL(セキュア・ソケット・レイヤー)により暗号化されており、お客様の個人情報は安全に保護されています。詳細はプライバシーポリシーをご参照ください。
+                    </p>
+                </details>
+
+                <details class="group border-b-2 border-primary/10 pb-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-headline text-lg text-primary hover:text-secondary transition-colors">
+                        <span data-en="Is online media coverage possible?">オンラインメディアでの掲載は可能ですか?</span>
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <p class="font-body text-on-surface/70 mt-4" data-en="Of course. Online media coverage is most welcome. Please refer to our press kit for details, or feel free to contact us.">
+                        もちろんです。オンラインメディアでのご掲載も大歓迎です。詳細はプレスキットをご参照いただくか、お気軽にお問合せください。
+                    </p>
+                </details>
+
+                <details class="group border-b-2 border-primary/10 pb-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-headline text-lg text-primary hover:text-secondary transition-colors">
+                        <span data-en="Contact outside of business hours">営業時間外のご連絡について</span>
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <p class="font-body text-on-surface/70 mt-4" data-en="Please feel free to send inquiries outside of business hours via our contact form or social media DMs. We will respond in order starting the next business day.">
+                        営業時間外のお問合せは、メールフォームまたはSNS DM にてお気軽にお送りください。翌営業日以降、順次ご対応させていただきます。
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="scroll-reveal bg-primary text-on-primary py-24 md:py-32 px-8">
+            <div class="max-w-7xl mx-auto text-center">
+                <h2 class="font-headline text-4xl md:text-5xl mb-8 leading-tight">
+                    <span class="lang-jp">ご質問やご相談を<br/>お待ちしております。</span>
+                    <span class="lang-en hidden">We Look Forward<br/>to Your Questions.</span>
+                </h2>
+                <p class="font-body text-lg mb-12 opacity-90 max-w-2xl mx-auto leading-relaxed" data-en="No matter the topic. Consultations on Japanese cultural preservation, questions about our programs, partnership proposals, and more.">
+                    どのようなことでも構いません。日本文化の保全についてのご相談、<br/>プログラムへのご質問、パートナーシップのご提案など。
+                </p>
+                <a href="#contact-form" class="inline-block bg-on-primary text-primary px-10 py-4 font-headline text-sm tracking-widest hover:bg-primary-container hover:text-on-primary transition-all duration-300" data-en="Back to Form">
+                    フォームに戻る
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="w-full py-20 px-8 md:px-16 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <div class="font-headline text-sm text-primary mb-4 leading-relaxed"><span class="lang-jp">一般社団法人<br/>日本文化教育発信機構</span><span class="lang-en hidden">Japan Culture Education<br/>Dissemination Organization</span></div>
+                    <p class="font-body text-xs tracking-widest text-primary/60 leading-loose"><span class="lang-jp">〒802－0816<br/>福岡県北九州市小倉南区若園2－6－34</span><span class="lang-en hidden">〒802-0816<br/>2-6-34 Wakazono, Kokuraminami-ku,<br/>Kitakyushu, Fukuoka</span></p>
+                    <div class="flex space-x-4 mt-6">
+                        <span class="material-symbols-outlined text-primary/40 hover:text-secondary cursor-pointer transition-colors text-xl">share</span>
+                        <span class="material-symbols-outlined text-primary/40 hover:text-secondary cursor-pointer transition-colors text-xl">mail</span>
+                    </div>
+                </div>
+                <div class="flex flex-col space-y-4">
+                    <h5 class="font-label text-[10px] tracking-[0.3em] text-secondary uppercase mb-2">Navigation</h5>
+                    <a class='font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors' href='index.html'>ホーム</a>
+                    <a class='font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors' href='about.html'>私たちの想い</a>
+                    <a class='font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors' href='activities.html'>活動内容</a>
+                    <a class='font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors' href='support.html'>支援と参加</a>
+                </div>
+                <div class="flex flex-col space-y-4">
+                    <h5 class="font-label text-[10px] tracking-[0.3em] text-secondary uppercase mb-2">Connect</h5>
+                    <a class='font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors' href='contact.html'>お問い合わせ</a>
+                    <a href="#"            class="font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors">プレスキット</a>
+                    <a href="#"            class="font-body text-[10px] tracking-widest uppercase text-primary/50 hover:text-secondary transition-colors">プライバシーポリシー</a>
+                </div>
+                <div class="flex flex-col">
+                    <h5 class="font-label text-[10px] tracking-[0.3em] text-secondary uppercase mb-6">Newsletter</h5>
+                    <div class="flex items-center border-b border-primary/20 pb-2">
+                        <input type="email" placeholder="メールアドレス" class="bg-transparent border-none text-xs w-full focus:ring-0 placeholder:opacity-40 tracking-widest font-body"/>
+                        <button class="material-symbols-outlined text-secondary text-sm">arrow_forward</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-primary/5 pt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                <p class="font-label text-[10px] tracking-widest uppercase text-primary/40" data-en="© 2024 Japan Culture Education Dissemination Organization. All rights reserved.">© 2024 一般社団法人 日本文化教育発信機構. All rights reserved.</p>
+                <div class="flex space-x-8 opacity-30">
+                    <span class="font-label text-[10px] tracking-widest uppercase text-primary">Since 2024</span>
+                    <span class="font-label text-[10px] tracking-widest uppercase text-primary">Kyoto, Japan</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="side-decoration">
+        <div class="h-24 w-[1px] bg-secondary/30"></div>
+        <div class="writing-vertical font-label text-[10px] tracking-[0.4em] uppercase text-secondary/50">Founded 2024 • Cultural Heritage</div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
